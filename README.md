@@ -5,23 +5,26 @@
   Hi, I'm <strong>Keerthana N</strong>
 </h1>
 
-<h3>Cybersecurity Enthusiast | CSE (Cybersecurity) | Python • Forensics • Threat Analysis</h3>
+<h3>SIH 2025 Finalist | Red Teaming • SOC Operations • Full-Stack Security Tooling</h3>
 
 <div align="left">
   <img align="right" width="350" src="https://user-images.githubusercontent.com/74038190/221352989-518609ab-b4d1-459e-929f-a08cd2bd9b3c.gif" />
 
   <p>
-    I'm a Computer Science student specializing in Cybersecurity, focused on building practical security tools and understanding real-world attack and defense techniques.  
-    My work spans security auditing, intrusion detection, phishing analysis, and cyber defense simulation systems.
+    I'm a final-year Computer Science & Engineering (Cybersecurity) student at Royal College of Engineering & Technology, Kerala (KTU),
+    building practical security tools while working across red team, blue team, and full-stack development.
+    My work spans SOC triage, threat intelligence, digital forensics, VAPT, and secure software engineering.
   </p>
 
   <p>
-    I’m particularly interested in SOC operations, threat intelligence, and developing intelligent security systems that combine automation with deep analysis.
+    A Smart India Hackathon 2025 Finalist (NTRO problem statement), Cohort Champion at the 16th TMA Innovation Hykoon Challenge,
+    and Institutional Student Lead of my college's IEDC. I care most about SOC operations and blue-team defense,
+    but I actively explore red-team and offensive security work as well.
   </p>
 
   <p>
-    <img src="https://img.shields.io/badge/🌍_India-1e1e2e?style=for-the-badge" />
-    <img src="https://img.shields.io/badge/🎯_Cybersecurity_Research-1e1e2e?style=for-the-badge" />
+    <img src="https://img.shields.io/badge/🌍_Kerala,_India-1e1e2e?style=for-the-badge" />
+    <img src="https://img.shields.io/badge/🎯_SOC_%26_Threat_Intelligence-1e1e2e?style=for-the-badge" />
     <img src="https://img.shields.io/badge/🤝_Open_to_Collaboration-1e1e2e?style=for-the-badge" />
   </p>
 
@@ -34,6 +37,10 @@
 
   <a href="https://www.linkedin.com/in/keerthana-n-2ofe">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logoColor=white" />
+  </a>
+
+  <a href="https://keerthananamminikkara.vercel.app">
+    <img src="https://img.shields.io/badge/Portfolio-1e1e2e?style=for-the-badge" />
   </a>
 
   <a href="mailto:keerthanapalakkaparambil@gmail.com">
@@ -54,9 +61,9 @@
 <table>
 <tr>
 <td width="50%" align="center">
-<h3>💻 Programming</h3>
+<h3>💻 Programming & Dev</h3>
 
-<img src="https://skillicons.dev/icons?i=python,c,html,css,js" />
+<img src="https://skillicons.dev/icons?i=python,c,html,css,js,react,nodejs,flask" />
 
 </td>
 
@@ -64,11 +71,12 @@
 <h3>🔐 Cybersecurity</h3>
 
 <p>
-• Network Security <br/>
-• Digital Forensics <br/>
-• Malware Analysis <br/>
-• Penetration Testing (Learning) <br/>
-• Threat Intelligence <br/>
+• Web App Pentesting & OWASP Top 10 <br/>
+• SOC Monitoring & Threat Triage <br/>
+• Digital Forensics & Log Analysis <br/>
+• Network Recon & PCAP Analysis <br/>
+• Threat Intelligence & IOC Identification <br/>
+• MITRE ATT&CK Mapping <br/>
 </p>
 
 </td>
@@ -78,7 +86,8 @@
 <td width="50%" align="center">
 <h3>🧰 Tools</h3>
 
-<img src="https://skillicons.dev/icons?i=linux,git,vscode" />
+<img src="https://skillicons.dev/icons?i=linux,git,vscode,vercel" />
+<p>Kali Linux • Burp Suite • Wireshark • Nmap • Scapy • Zeek</p>
 
 </td>
 
@@ -86,10 +95,10 @@
 <h3>📚 Concepts</h3>
 
 <p>
-• SOC Monitoring <br/>
+• Security Orchestration & Incident Response (SOAR) <br/>
 • Intrusion Detection Systems <br/>
-• Security Auditing <br/>
-• Machine Learning in Security <br/>
+• Security Auditing & Compliance <br/>
+• Machine Learning in Security (XGBoost, LightGBM) <br/>
 </p>
 
 </td>
@@ -99,44 +108,57 @@
 
 ---
 
-## 🚀 Projects
+## 🚀 Featured Projects
 
-### 🔍 Oculus Auditor  
-Cybersecurity-focused web application auditing tool that evaluates websites for misconfigurations, exposure risks, and compliance gaps.  
-Analyzes HTTP headers, cookies, server disclosures, and exposed secrets while generating audit-ready reports and real-time dashboards.
-
----
-
-### 🛡️ Sentinel Defense Platform  
-Hybrid NIDS + SOC simulation platform combining signature-based detection with ML-based threat analysis (XGBoost).  
-Detects SQL injection, XSS, and command injection using a multi-stage detection pipeline and intelligent threat scoring.
+### 🛰️ Sentinel — Attack Detection from IP Data
+Core developer on an IP intelligence security engine built for the **National Technical Research Organisation (NTRO)** problem statement at **Smart India Hackathon 2025**. Performs real-time classification of malicious URLs from packet indicators, with a live dashboard for warning graphs.
+`Python` `IP Intelligence` `Threat Detection` `Network Security`
 
 ---
 
-### 🐝 Credentia – Honeypot-Based Firewall  
-Lightweight Python-based firewall integrated with a honeypot system to detect, monitor, and deceive attackers.  
-Includes process monitoring, suspicious file detection, virus scanning, and attacker behavior logging.
+### 🔗 Parity — Collaborative Security Orchestration
+Core developer of a SOAR platform that consolidates SOC event streams for real-time alert triage, case assignment, and automated IP-blocking playbooks over WebSockets. Cohort Champion & Best Performing Team at the 16th TMA Innovation Hykoon Challenge, and YIP 2025 Preliminary Winner.
+`Flask` `SQLAlchemy` `Socket.IO` `Elasticsearch` `Incident Response`
 
 ---
 
-### 🎯 Insight – Phishing Detection System  
-Detects phishing and obfuscated URLs, including trailing and disguised links.  
-Focuses on URL analysis and real-time threat detection.
+### 🔍 Oculus Auditor
+Modular Python security toolkit built during my Elevate Labs internship — automates log auditing, port scanning, config-compliance checks, and threat feed queries, generating audit-ready reports.
+`Python` `Threat Analysis` `Security Automation`
 
 ---
 
-### 🧠 Cyberaura – Cybersecurity Learning Platform  
-A structured cybersecurity training ecosystem with modules for Red Team, Blue Team, Forensics, Malware Analysis, and SOC simulation.  
-Includes hands-on labs, attack simulations, and real-world case studies.
+### 🛡️ Bro, Be Vigilant!
+An OSINT-inspired cyber hygiene web app with automated breach checking, password strength analytics, and secure password generation in a cyberpunk console interface. **[Live App →](https://bro-be-vigilant.vercel.app/)**
+`HTML/CSS/JS` `OSINT` `API` `Vercel`
 
 ---
 
-## 🏆 Achievements  
+### 🎯 Phishing URL Detection Tool
+Standalone GUI application detecting Unicode domain spoofing and obfuscated/malicious links, cross-referenced against public blacklists. 🥈 2nd Place — RCET Innovative Hackathon.
+`Python` `GUI` `Phishing Classification`
 
-- 🥇 Winner – RCET Innovative Hackathon  
-- 🎯 Finalist – Smart India Hackathon (SIH) 2025  
-- 🏅 Coder Champion – 16th TMA Innovation Hykoon Cohort  
-- 🚀 Finalist in 5+ National-Level Hackathons  
+---
+
+### 📡 PulseMorse — Interactive Signaling
+Audio-visual Morse code translator using the Web Audio API for live oscillator synthesis and Canvas-based particle visualization, with adjustable pitch and speed. **[Live App →](https://pulsemorse.vercel.app/)**
+`Web Audio API` `Canvas API` `Vercel`
+
+---
+
+## 🏆 Achievements
+
+- 🎯 Finalist — Smart India Hackathon (SIH) 2025 (NTRO problem statement)
+- 🥇 Cohort Champion & Best Performing Team — 16th TMA Innovation Hykoon Challenge
+- 🥇 Preliminary Winner — YIP 2025
+- 🥈 2nd Place — RCET Innovative Hackathon
+- 🚀 Finalist in multiple national-level hackathons
+
+## 🎓 Leadership
+
+- Institutional Student Lead & EXECOM Lead, **IEDC** (Innovation and Entrepreneurship Development Centre)
+- IPR Lead, Institution's Innovation Council (IIC)
+- Cyber Crime Investigation Intern, District Police, Thrissur (Cyber Cell)
 
 ---
 
@@ -151,5 +173,7 @@ Includes hands-on labs, attack simulations, and real-world case studies.
 ## ❤️ Collaboration
 
 <p align="center">
-  Open to cybersecurity projects, research collaborations, and innovative security tool development 🚀
+  Open to cybersecurity projects, SOC/blue-team research, and full-stack security tool development 🚀
+  <br/>
+  Check out my full portfolio at <a href="https://keerthananamminikkara.vercel.app">keerthananamminikkara.vercel.app</a>
 </p>
