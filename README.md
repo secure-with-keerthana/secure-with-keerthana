@@ -170,7 +170,7 @@ Audio-visual Morse code translator using the Web Audio API for live oscillator s
 
 ---
 
-## ❤️ Collaboration
+## ❤️ Collaborations
 
 <p align="center">
   Open to cybersecurity projects, SOC/blue-team research, and full-stack security tool development 🚀
