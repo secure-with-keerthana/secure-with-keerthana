@@ -4,7 +4,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:00ff9c,100:0d1117&height=170&section=header&text=KEERTHANA%20N&fontSize=46&fontColor=00ff9c&fontAlignY=42&animation=fadeIn&desc=Cybersecurity%20%2B%20 In Progress%20&descAlignY=62&descSize=15&descAlign=50" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=00FF9C&center=true&vCenter=true&width=650&lines=Red+Teaming+%7C+SOC+Operations;SIH+2025+Finalist+4;Developer+cum+Freelancer" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=00FF9C&center=true&vCenter=true&width=650&lines=Red+Teaming+%7C+SOC+Operations;SIH+2025+Finalist;Developer+cum+Freelancer" alt="Typing SVG" />
 
 <br/>
 
