@@ -147,14 +147,15 @@ A hardware security testing tool in the spirit of the Flipper Zero and USB Rubbe
 - 🥇 Winner – RCET Innovative Hackathon  
 - 🎯 Finalist – Smart India Hackathon (SIH) 2025  
 - 🏅 Coder Champion – 16th TMA Innovation Hykoon Cohort  
-- 🚀 Finalist in 10+ National-Level Hackathons  
+- 🚀 Finalist in 5+ National-Level Hackathons  
 
 ---
 
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=KeerthanaaSeekumarr&theme=dark&hide_border=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=KeerthanaaSeekumarr&show_icons=true&theme=dark&hide_border=true&count_private=true" />
+  <img height="165" src="https://streak-stats.demolab.com?user=KeerthanaaSeekumarr&theme=dark&hide_border=true" />
 </div>
 
 ---
