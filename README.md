@@ -1,3 +1,4 @@
+
 <img align="center" alt="Banner" src="https://user-images.githubusercontent.com/22107794/139580686-887df369-edb8-4bc8-b607-4fbf6d7e4866.gif"/>
 
 <h1 align="left">
@@ -28,7 +29,7 @@
 <h3>🌐 Connect with Me</h3>
 
 <p align="left">
-  <a href="https://github.com/KeerthanaaSeekumarr">
+  <a href="https://github.com/secure-with-keerthana">
     <img src="https://img.shields.io/badge/GitHub-1A1A1A?style=for-the-badge&logoColor=white" />
   </a>
 
@@ -41,7 +42,7 @@
   </a>
 </p>
 
-  <img src="https://komarev.com/ghpvc/?username=KeerthanaaSeekumarr&style=flat-square&color=blue" alt="Profile Visit"/>
+  <img src="https://komarev.com/ghpvc/?username=secure-with-keerthana&style=flat-square&color=blue" alt="Profile Visit"/>
 </div>
 
 <br clear="all" />
@@ -134,7 +135,6 @@ A structured cybersecurity training ecosystem with modules for Red Team, Blue Te
 ### 👮 OfficerConnect *(in progress)*
 Secure shift briefing and internal comms app for law enforcement, replacing paper briefing sheets and email chains with an encrypted, auditable channel. Features zero-knowledge E2EE for briefings and BOLO alerts, TOTP 2FA, role-based access, and a panic broadcast system — architected and built as sole developer.
 
-
 ---
 
 ### 🔌 Pentest Device *(in progress)*
@@ -154,8 +154,7 @@ A hardware security testing tool in the spirit of the Flipper Zero and USB Rubbe
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=KeerthanaaSeekumarr&show_icons=true&theme=dark&hide_border=true&count_private=true" />
-  <img height="165" src="https://streak-stats.demolab.com?user=KeerthanaaSeekumarr&theme=dark&hide_border=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=secure-with-keerthana&show_icons=true&theme=dark&hide_border=true&count_private=true" />
 </div>
 
 ---
