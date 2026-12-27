@@ -1,166 +1,112 @@
-
-<img align="center" alt="Banner" src="https://user-images.githubusercontent.com/22107794/139580686-887df369-edb8-4bc8-b607-4fbf6d7e4866.gif"/>
-
-<h1 align="left">
-  <img src="https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif" width="28" />
-  Hi, I'm <strong>Keerthana N</strong>
-</h1>
-
-<h3>Cybersecurity Enthusiast | CSE (Cybersecurity) | Python • Forensics • Threat Analysis</h3>
-
-<div align="left">
-  <img align="right" width="350" src="https://user-images.githubusercontent.com/74038190/221352989-518609ab-b4d1-459e-929f-a08cd2bd9b3c.gif" />
-
-  <p>
-    I'm a Computer Science student specializing in Cybersecurity, focused on building practical security tools and understanding real-world attack and defense techniques.  
-    My work spans security auditing, intrusion detection, phishing analysis, and cyber defense simulation systems.
+<div align="center">
+  <a href="https://keerthananamminikkara.vercel.app/" title="Visit Keerthana's portfolio">
+    <img src="assets/identity.svg" width="100%" alt="Keerthana N — Cybersecurity Intern at IIT Madras CyStar. Security engineering and digital forensics.">
+  </a>  <p>
+    <a href="https://keerthananamminikkara.vercel.app/" title="Personal portfolio"><strong>Portfolio</strong></a>
+    &nbsp; · &nbsp;
+    <a href="https://linkedin.com/in/keerthana-namminikkara" title="Connect on LinkedIn"><strong>LinkedIn</strong></a>
+    &nbsp; · &nbsp;
+    <a href="mailto:keerthanapalakkaparambil@gmail.com" title="Send an email"><strong>Email</strong></a>
+    &nbsp; · &nbsp;
+    <a href="https://github.com/secure-with-keerthana?tab=repositories" title="Explore public repositories"><strong>Repositories</strong></a>
   </p>
-
   <p>
-    I’m particularly interested in SOC operations, threat intelligence, and developing intelligent security systems that combine automation with deep analysis.
+    <a href="#about-me">About</a> ·
+    <a href="#experience--leadership">Experience</a> ·
+    <a href="#selected-projects">Projects</a> ·
+    <a href="#technical-toolkit">Toolkit</a> ·
+    <a href="#achievements--education">Milestones</a> ·
+    <a href="#contribution-activity">Activity</a>
   </p>
+</div>About me
 
-  <p>
-    <img src="https://img.shields.io/badge/🌍_India-1e1e2e?style=for-the-badge" />
-    <img src="https://img.shields.io/badge/🎯_Cybersecurity_Research-1e1e2e?style=for-the-badge" />
-    <img src="https://img.shields.io/badge/🤝_Open_to_Collaboration-1e1e2e?style=for-the-badge" />
-  </p>
+I am Keerthana N, a final-year B.Tech Computer Science and Engineering (Cybersecurity) student from Kerala, India, currently a Cybersecurity Intern at IIT Madras — CyStar (Centre for Cybersecurity, Trust and Reliability).
 
-<h3>🌐 Connect with Me</h3>
+I build security tools from the detection logic to the investigation interface. My interests lie in SOC operations, threat detection, digital forensics, network security, and security engineering. I enjoy connecting the attacker's perspective with the defender's need for reliable evidence and actionable intelligence.
 
-<p align="left">
-  <a href="https://github.com/secure-with-keerthana">
-    <img src="https://img.shields.io/badge/GitHub-1A1A1A?style=for-the-badge&logoColor=white" />
-  </a>
+Beyond engineering, I've led student innovation initiatives, directed a national hackathon, and worked in applied cybersecurity environments.
+Experience & leadership
 
-  <a href="https://www.linkedin.com/in/keerthana-n-2ofe">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logoColor=white" />
-  </a>
+Role	Organization	Period
+Cybersecurity Intern	IIT Madras · CyStar	Present
+Institutional Lead 1 & CEO	IEDC RCET	Jan – Dec 2026
+Founder & Event Director	Hackverse 2026	2026
+Cybersecurity Intern	District Police, Thrissur · Cyber Cell	Jul 2026 · Completed
+Cybersecurity Intern	Elevate Labs	Sep – Nov 2025 · Completed
+At IEDC RCET, I served in student innovation leadership and founded and directed Hackverse 2026. At the Thrissur Cyber Cell, I gained exposure to cyber investigations, monitoring and documentation. My Elevate Labs internship focused on web vulnerability assessment, penetration testing and security reporting.
+Selected projects
 
-  <a href="mailto:keerthanapalakkaparambil@gmail.com">
-    <img src="https://img.shields.io/badge/Email-1e1e2e?style=for-the-badge" />
-  </a>
-</p>
+Sentinel · URL-based web attack detection
 
-  <img src="https://komarev.com/ghpvc/?username=secure-with-keerthana&style=flat-square&color=blue" alt="Profile Visit"/>
-</div>
+A hybrid rule-based and machine-learning detection pipeline that analyzes PCAP and IPDR data for URL-based web attacks, with an investigation dashboard. Built for the Smart India Hackathon 2025 Grand Finale.
 
-<br clear="all" />
+Network security · PCAP/IPDR · XGBoost · Threat analysis
 
----
+Explore Sentinel ↗ · SIH 2025 milestone
+PARITY · AI-assisted SIEM & SOC
 
-## 🛠️ Skills
+A SIEM and SOC platform designed for log ingestion, event correlation, alert prioritization and auditable mitigation, turning security events into useful analyst workflows.
 
-<p align="center">
-<table>
-<tr>
-<td width="50%" align="center">
-<h3>💻 Programming</h3>
+SIEM · SOC · Event correlation · Threat intelligence
 
-<img src="https://skillicons.dev/icons?i=python,c,html,css,js" />
+Explore PARITY ↗
+THREX · digital forensic framework
+<img src="assets/threx.svg" width="100%" alt="THREX concept: Windows and Linux endpoint agents, ESP32 authentication, SHA-256 evidence integrity, and an investigation workflow." title="THREX — illustrative forensic workspace">My ongoing major project: a cross-platform digital forensic framework for Windows and Linux, independently architected around evidence integrity, lightweight endpoint agents, SHA-256 hashing, MITRE ATT&CK mapping and an ESP32-based investigator authentication module.
 
-</td>
+Digital forensics · Endpoint engineering · Evidence integrity · ESP32
 
-<td width="50%" align="center">
-<h3>🔐 Cybersecurity</h3>
+In development · No public repository
 
-<p>
-• Network Security <br/>
-• Digital Forensics <br/>
-• Malware Analysis <br/>
-• Penetration Testing (Learning) <br/>
-• Threat Intelligence <br/>
-</p>
+<sub>Project graphics are original illustrations of the concepts, not live product screenshots.</sub>
+More security work
+Project	Focus
+Adaptis	Passive cyber threat detection console for one-way network traffic
+Oculus Auditor	Python web vulnerability scanner with CLI, Flask interface and structured reports
+End_Crypt	Encryption-focused project
+Wazuh SOC home lab	Alert triage, custom detection rules and file integrity monitoring
+<details>
+  <summary><strong>Other public builds and internship labs</strong></summary>
+Repository	Area
+PulseMorse	Interactive Morse code signaling and visualization
+Aurora	Next.js e-commerce storefront
+Pomo_clock	JavaScript project
+virtuous	JavaScript project
+Elevate Labs · Task 1	Vulnerability assessment and penetration testing documentation
+Elevate Labs · Task 2	Phishing email analysis
+Elevate Labs · Task 3	Vulnerability scanning and reporting
+Elevate Labs · Task 4	Windows and Linux firewall configuration
+  Browse all public repositories ↗
+</details>Technical toolkit
 
-</td>
-</tr>
+Domain	Tools & capabilities
+SOC & threat detection	Wazuh, Splunk, MITRE ATT&CK, log analysis, alert triage, event correlation
+Network & web security	Wireshark, Nmap, Burp Suite, PCAP analysis, OWASP Top 10
+Digital forensics	Evidence hashing, integrity tracking, endpoint monitoring, investigation reporting
+Security development	Python, C, JavaScript, Flask, REST APIs, detection pipelines
+Systems	Linux (Kali, Ubuntu), Windows, Git, ESP32
 
-<tr>
-<td width="50%" align="center">
-<h3>🧰 Tools</h3>
+Achievements & education
 
-<img src="https://skillicons.dev/icons?i=linux,git,vscode" />
+- Grand Finale Finalist — Smart India Hackathon 2025. Milestone post ↗
+- Winner — RCET Innovative Hackathon
+- Cohort Champion — 16th TMA Innovation Hykoon
+- Finalist in 5+ national-level hackathons
+- Founder & Event Director — Hackverse 2026
+B.Tech · Computer Science and Engineering (Cybersecurity)
+Royal College of Engineering and Technology · APJ Abdul Kalam Technological University
+CGPA: 7.20 · Expected graduation: June 2027
 
-</td>
-
-<td width="50%" align="center">
-<h3>📚 Concepts</h3>
-
-<p>
-• SOC Monitoring <br/>
-• Intrusion Detection Systems <br/>
-• Security Auditing <br/>
-• Machine Learning in Security <br/>
-</p>
-
-</td>
-</tr>
-</table>
-</p>
-
----
-
-## 🚀 Projects
-
-### 🛡️ Sentinel Defense Platform
-Hybrid NIDS + SOC simulation platform combining signature-based detection with ML-based threat analysis (XGBoost). Detects SQL injection, XSS, and command injection using a multi-stage detection pipeline and intelligent threat scoring. Built for SIH 2025 (Grand Finalist), for NTRO — sole developer.
-
----
-
-### 🧭 PARITY
-Forensic-aware hybrid threat correlation framework for passive URL attack detection, correlating PCAP/IPDR data with ML-based scoring. Currently being developed into a publication-ready research paper.
-
----
-
-### 🔍 Oculus Auditor
-Cybersecurity-focused web application auditing tool that evaluates websites for misconfigurations, exposure risks, and compliance gaps. Analyzes HTTP headers, cookies, server disclosures, and exposed secrets while generating audit-ready reports and real-time dashboards. Built during my Elevate Labs internship.
-
----
-
-### 🐝 Credentia – Honeypot-Based Firewall
-Lightweight Python-based firewall integrated with a honeypot system to detect, monitor, and deceive attackers. Includes process monitoring, suspicious file detection, virus scanning, and attacker behavior logging.
-
----
-
-### 🎯 Insight – Phishing Detection System
-Detects phishing and obfuscated URLs, including trailing and disguised links. Focuses on URL analysis and real-time threat detection.
-
----
-
-### 🧠 Cyberaura – Cybersecurity Learning Platform
-A structured cybersecurity training ecosystem with modules for Red Team, Blue Team, Forensics, Malware Analysis, and SOC simulation. Includes hands-on labs, attack simulations, and real-world case studies.
-
----
-
-### 👮 OfficerConnect *(in progress)*
-Secure shift briefing and internal comms app for law enforcement, replacing paper briefing sheets and email chains with an encrypted, auditable channel. Features zero-knowledge E2EE for briefings and BOLO alerts, TOTP 2FA, role-based access, and a panic broadcast system — architected and built as sole developer.
-
----
-
-### 🔌 Pentest Device *(in progress)*
-A hardware security testing tool in the spirit of the Flipper Zero and USB Rubber Ducky, built on a Raspberry Pi.
-
----
-
-## 🏆 Achievements  
-
-- 🥇 Winner – RCET Innovative Hackathon  
-- 🎯 Finalist – Smart India Hackathon (SIH) 2025  
-- 🏅 Coder Champion – 16th TMA Innovation Hykoon Cohort  
-- 🚀 Finalist in 5+ National-Level Hackathons  
-
----
-
-## 📊 GitHub Stats
+Certifications: IBM Cybersecurity Fundamentals · Cisco Ethical Hacking · CompTIA Security+ (preparing)
+Contribution activity
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=secure-with-keerthana&show_icons=true&theme=dark&hide_border=true&count_private=true" />
-</div>
+  <a href="https://github.com/secure-with-keerthana" title="View my GitHub contribution activity">
+    <img src="assets/contribution-snake.svg" width="100%" alt="Animated GitHub contribution snake">
+  </a>
+  <p><a href="https://github.com/secure-with-keerthana?tab=repositories">Explore my repositories</a> · <a href="https://github.com/secure-with-keerthana?tab=overview">View contribution activity</a></p>
+</div>Let's connect
 
----
+I'm open to collaborating on cybersecurity research, hands-on security engineering, digital forensics and detection systems.
 
-## ❤️ Collaboration
-
-<p align="center">
-  Open to cybersecurity projects, research collaborations, and innovative security tool development 🚀
-</p>
+Portfolio · LinkedIn · Email · Profile source
+<p align="center"><i>Build with curiosity. Defend with evidence. Lead with purpose.</i></p>
