@@ -27,7 +27,6 @@
 
 I'm a cybersecurity student and developer from Kerala, India, working at the intersection of threat detection, security operations, and digital forensics. I enjoy turning network activity and security events into findings that can support an investigation or defensive response.
 
-- **Current role:** Cybersecurity Intern at [IIT Madras CyStar](https://cystar.iitm.ac.in/about/ "Centre for Cybersecurity, Trust and Reliability").
 - **Focus areas:** SOC operations, threat hunting, incident response, digital forensics, network security.
 - **Currently building:** THREX, a hardware-assisted forensic framework for Windows and Linux.
 - **Education:** B.Tech CSE (Cybersecurity), Royal College of Engineering and Technology, APJ Abdul Kalam Technological University.
@@ -148,7 +147,6 @@ Evidence hashing · Endpoint monitoring · Integrity tracking · Investigation r
 
 | Role | Organization | Duration |
 | :--- | :--- | :--- |
-| **Cybersecurity Intern** | [IIT Madras CyStar](https://cystar.iitm.ac.in/about/ "About the Centre") | **Present** |
 | **Institutional Lead 1 & CEO** | [IEDC RCET](https://iedc.royalcet.ac.in/team/keerthana-n "My IEDC leadership profile") | Jan–Dec 2026 |
 | **Founder & Event Director** | [Hackverse 2026](https://iedc.royalcet.ac.in/hackverse "Official Hackverse page") | 2026 |
 | **Cybersecurity Intern** | District City Police, Thrissur · Cyber Cell | July 2026 · Completed |
