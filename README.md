@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <b>)</b>
+  <b></b>
 </p>
 
 <p align="center">
