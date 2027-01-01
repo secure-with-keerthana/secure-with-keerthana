@@ -157,6 +157,7 @@ Evidence hashing · Endpoint monitoring · Integrity tracking · Investigation r
 - **Grand Finale Finalist**, Smart India Hackathon 2025.
 - **Cohort Champion**, 16th TMA Innovation Hykoon.
 - **Winner**, RCET Innovative Hackathon.
+-  **Finalist**, Almost 15+ Technical Development Events .
 - **B.Tech CSE (Cybersecurity)**, RCET · APJ Abdul Kalam Technological University · **CGPA: 7.20**.
 
 ---
