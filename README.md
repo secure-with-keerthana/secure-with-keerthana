@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://keerthananamminikkara.pages.dev/" title="Explore my cybersecurity portfolio">
-    <img src="https://raw.githubusercontent.com/secure-with-keerthana/secure-with-keerthana/profile-art/intro.svg" alt="Cybersecurity Intern at IIT Madras CyStar, threat detection, SOC engineering, digital forensics and security tools">
+    <img src="https://raw.githubusercontent.com/secure-with-keerthana/secure-with-keerthana/profile-art/intro.svg" alt=" SOC Engineering Threat detection, digital forensics and security tools">
   </a>
 </p>
 
