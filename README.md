@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <b>Cybersecurity Intern at IIT Madras CyStar · B.Tech CSE (Cybersecurity)</b>
+  <b>)</b>
 </p>
 
 <p align="center">
